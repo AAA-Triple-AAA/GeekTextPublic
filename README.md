@@ -38,7 +38,7 @@ Geek Text is a robust Spring Boot REST API designed for browsing and purchasing 
 ### Configuration
 1.  **Clone the repository**:
     ```bash
-    git clone [https://github.com/AAA-Triple-AAA/geek-text.git](https://github.com/AAA-Triple-AAA/geek-text.git)
+    git clone https://github.com/AAA-Triple-AAA/geek-text.git
     ```
 2.  **Environment Variables**: Create a `.env` file in the root directory with your database connection:
     ```text
